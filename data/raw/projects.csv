@@ -1,0 +1,11 @@
+project_id,project_name,floor_type,area_sft,contract_rate_tk,start_date,planned_days
+P01,Pharma Plant A,PU,42000,185,2026-07-04,45
+P02,Food Factory B,PU,28000,190,2026-07-11,35
+P03,Garments Unit C,Epoxy,55000,95,2026-07-18,40
+P04,Warehouse D,Epoxy,70000,88,2026-08-01,42
+P05,Hospital E,PU,18000,210,2026-08-08,30
+P06,Beverage Plant F,PU,36000,180,2026-08-15,40
+P07,Car Park G,Epoxy,48000,92,2026-08-22,35
+P08,Textile Mill H,Epoxy,62000,90,2026-09-05,45
+P09,Laboratory I,PU,12000,230,2026-09-12,22
+P10,Cold Store J,PU,24000,195,2026-09-19,30

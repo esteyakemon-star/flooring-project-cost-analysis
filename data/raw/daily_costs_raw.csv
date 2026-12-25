@@ -1,0 +1,871 @@
+date,site,cost_type,workers,ot_hours,sft_done,amount_tk
+2026-07-26,GARMENTS UNIT C,Labour,9.0,0.8,1371.0,10386
+2026-08-08,Pharma plant A,Transport,,,,3500
+31-Aug-26,BEVERAGE PLANT F,labour,8.0,0.4,1229.0,8816
+28-Sep-26,Cold Store J,Labour,8.0,0.6,879.0,9024
+2026-10-26,Textile Mill H,material,,,,64049
+2026-08-05,FOOD FACTORY B,Labour,8.0,0.5,647.0,8920
+16/08/2026,Pharma Plant A,Labour,12.0,0.2,1640.0,12912
+18-Aug-26,Food Factory B,Labour,7.0,0.7,751.0,7987
+09-Aug-26,Food Factory B,Transport,,,,800
+2026-07-25,Food Factory B,Material,,,,"60,231"
+16/07/2026,Pharma Plant A,Transport,,,,800
+2026-10-21,TEXTILE MILL H,Labour,8.0,3.6,1321.0,"12,144"
+12/08/2026,Hospital E,Material,,,,92158
+14-Sep-26,Car Park G,Material,,,,"97,977"
+14-Sep-26,Beverage Plant F,Labour,9.0,2.1,1120.0,"11,907"
+11/08/2026,Hospital E,Material,,,,80805
+2026-08-27,Hospital E,Material,,,,44462
+13-Sep-26,Textile Mill H,Material,,,,53210
+12/09/2026,Laboratory I,Labour,5.0,0.3,380.0,5445
+2026-09-23,Laboratory I,Labour,5.0,0.3,477.0,5445
+08/09/2026,Textile Mill H,Labour,9.0,0.8,1173.0,"10,386"
+27-Jul-26,Pharma Plant A,Transport,,,,1900
+06/09/2026,Textile Mill H,Labour,8.0,2.2,1533.0,10688
+2026-08-16,Hospital E,Transport,,,,1500
+26-Oct-26,Textile Mill H,Labour,7.0,4.5,1420.0,"11,445"
+2026-08-22,Warehouse D,Material,,,,85915
+14-Jul-26, Food Factory B ,Labour,7.0,0.7,840.0,7987
+26/07/2026,Food Factory B,Material,,,,"72,481"
+06/09/2026,Textile Mill H,Material,,,,"70,785"
+2026-08-30,Warehouse D,Labour,9.0,0.3,1782.0,"9,801"
+2026-08-27,Car Park G,Transport,,,,"1,300"
+05/09/2026,Textile Mill H,Material,,,,"56,219"
+27/10/2026,Textile Mill H,Transport,,,,"3,900"
+09-Sep-26,Warehouse D,Labour,9.0,0.6,2370.0,10152
+2026-07-18,Garments Unit C,transport,,,,1100
+23-Jul-26,GARMENTS UNIT C,material,,,,41345
+23-Jul-26,Food Factory B,Labour,7.0,0.6,922.0,7896
+29-Aug-26, Warehouse D ,Labour,10.0,1.2,1612.0,12060
+2026-09-12,Car Park G,Material,,,,67512
+29-Jul-26,Pharma Plant A,Labour,10.0,1.7,1217.0,"12,710"
+2026-10-25,Textile Mill H,Material,,,,51337
+21-Sep-26,Cold Store J,Material,,,,"87,313"
+08/07/2026,Pharma Plant A,Material,,,,105041
+2026-07-16,Food Factory B,Labour,8.0,0.3,976.0,8712
+2026-09-03,Warehouse D,Labour,9.0,0.4,2065.0,"9,918"
+09-Aug-26,Hospital E,Material,,,,46733
+2026-08-23,Garments Unit C,Labour,8.0,0.7,1547.0,9128
+2026-08-03,Pharma Plant A,Labour,9.0,0.2,1378.0,9684
+2026-09-01,Garments Unit C,Material,,,,"78,556"
+04/08/2026,Pharma plant A,Transport,,,,900
+30-Aug-26,Garments Unit C,Transport,,,,900
+18-Jul-26,Pharma Plant A,Labour,10.0,0.4,1187.0,"11,020"
+2026-09-26,Beverage Plant F,Material,,,,77729
+2026-09-07,Hospital E,Material,,,,"41,993"
+2026-08-18,Pharma Plant A,Material,,,,"74,317"
+05/08/2026,Garments Unit C,Transport,,,,
+2026-09-09,Warehouse D,Material,,,,108228
+22/08/2026,GARMENTS UNIT C,Material,,,,"56,045"
+19-Jul-26,Pharma plant A,Labour,10.0,0.4,909.0,"11,020"
+19-Sep-26,Textile Mill H,Labour,9.0,2.8,1349.0,12726
+13-Sep-26,Warehouse D,Material,,,,"77,787"
+02-Sep-26,Beverage Plant F,Material,,,,85304
+2026-09-09,Car Park G,Material,,,,"88,294"
+2026-09-17,Textile Mill H,Labour,9.0,1.4,1323.0,11088
+27-Aug-26, Car Park G ,Labour,9.0,0.9,1544.0,10503
+23/08/2026,Hospital E,Material,,,,67877
+17/08/2026,Garments Unit C,Transport,,,,1200
+2026-07-11,Pharma Plant A,Material,,,,77598
+31/08/2026,Hospital E,Material,,,,98157
+2026-08-17, Garments Unit C ,material,,,,
+2026-09-28,Textile Mill H,Transport,,,,"2,300"
+18/10/2026,Cold Store J,Labour,7.0,0.9,608.0,"8,169"
+2026-08-13,Garments Unit C,transport,,,,"2,100"
+2026-08-15, Pharma Plant A ,Material,,,,97438
+11-Oct-26,Textile Mill H,labour,8.0,2.4,1360.0,10896
+06-Oct-26,Laboratory I,Labour,5.0,0.3,31.0,5445
+2026-09-26,Cold Store J,Transport,,,,"1,600"
+13-Jul-26,PHARMA PLANT A,Material,,,,112346
+2026-08-13,Food Factory B,Labour,8.0,0.1,873.0,8504
+2026-09-07,Textile Mill H,Labour,9.0,2.0,1899.0,"11,790"
+12/07/2026,Food Factory B,Material,,,,74912
+10/09/2026,WAREHOUSE D,Material,,,,109104
+2026-08-26, Warehouse D ,Labour,9.0,1.3,1500.0,"10,971"
+19-Sep-26,Beverage Plant F,Labour,11.0,0.3,1190.0,11979
+31-Aug-26,Car Park G,Material,,,,"35,394"
+18/08/2026,Hospital E,Labour,4.0,0.2,400.0,"4,304"
+26/09/2026, Beverage Plant F ,Labour,7.0,0.9,779.0,8169
+28/07/2026,Garments Unit C,Labour,10.0,0.3,1418.0,10890
+03-Aug-26, Garments Unit C ,Material,,,,"82,710"
+26-Aug-26,Car Park G,Material,,,,93976
+15-Aug-26,Beverage Plant F,Material,,,,89357
+30-Aug-26, Warehouse D ,Material,,,,"82,599"
+12-Aug-26,Pharma Plant A,Labour,10.0,0.5,773.0,"11,150"
+09-Aug-26,Warehouse D,Material,,,,110830
+01/09/2026,Beverage Plant F,Labour,7.0,0.1,750.0,7441
+22/08/2026,Car Park G,Transport,,,,1900
+13/07/2026,Food Factory B,Labour,8.0,0.8,1074.0,9232
+29/07/2026,Garments Unit C,Labour,8.0,0.6,1809.0,9024
+2026-08-24, Car Park G ,Material,,,,74964
+02-Sep-26,Car Park G,Material,,,,66674
+03/10/2026,Textile Mill H,Labour,10.0,1.8,1402.0,"12,840"
+27-Jul-26, Garments Unit C ,Labour,8.0,0.8,1608.0,9232
+14/09/2026,Laboratory I,Material,,,,"58,584"
+14-Sep-26,Warehouse D,Transport,,,,4200
+2026-09-12,Car Park G,Transport,,,,1200
+03-Aug-26,Food Factory B,Labour,7.0,2.1,431.0,"9,261"
+2026-09-07, Car Park G ,Material,,,,56593
+2026-08-02,Pharma Plant A,Labour,9.0,0.6,1304.0,10152
+2026-08-04,Food Factory B,labour,6.0,0.2,452.0,6456
+2026-08-18,Beverage plant F,Material,,,,66429
+25/07/2026,PHARMA PLANT A,Labour,10.0,0.1,923.0,10630
+2026-09-07,Car Park G,Labour,7.0,1.0,1137.0,8260
+16-Sep-26,Beverage Plant F,Material,,,,109317
+2026-08-20,Warehouse D,Material,,,,"92,479"
+25/07/2026,Garments Unit C,Material,,,,"58,301"
+04/08/2026,Food Factory B,Material,,,,46090
+26-Jul-26,Pharma Plant A,Transport,,,,1900
+10/08/2026,Warehouse D,Material,,,,"76,329"
+12-Aug-26,Pharma Plant A,material,,,,"77,539"
+2026-08-29,Warehouse D,Material,,,,"72,976"
+2026-09-10,Hospital E,Labour,6.0,2.3,481.0,
+2026-09-30,Laboratory I,Material,,,,76754
+22/09/2026,Car Park G,Material,,,,76821
+14-Sep-26,TEXTILE MILL H,Material,,,,110873
+26-Sep-26,Cold Store J,Material,,,,81009
+25/10/2026,Textile Mill H,Labour,8.0,0.3,1049.0,"8,712"
+20-Sep-26,Cold Store J,labour,8.0,0.4,1233.0,8816
+07/09/2026,Warehouse D,Labour,10.0,1.3,1639.0,12190
+2026-09-06,Car Park G,Labour,7.0,0.2,764.0,"7,532"
+02/09/2026,Garments Unit C,Labour,9.0,1.0,1237.0,10620
+12/09/2026,Warehouse D,Labour,9.0,1.2,2025.0,10854
+27-Sep-26,Beverage Plant F,Transport,,,,1100
+27/09/2026,Textile Mill H,Labour,8.0,1.9,1211.0,10376
+19-Sep-26,Textile Mill H,Material,,,,"61,306"
+2026-08-29,Hospital E,Material,,,,"97,458"
+21-Sep-26,Laboratory I,Labour,7.0,0.5,719.0,"7,805"
+24-Aug-26,Warehouse D,Material,,,,96992
+06-Oct-26,Textile Mill H,Labour,9.0,2.1,1135.0,11907
+2026-08-11,Pharma Plant A,Labour,8.0,0.2,826.0,8608
+16-Jul-26,Food Factory B,Material,,,,"98,726"
+27/09/2026,Beverage Plant F,Labour,10.0,0.6,1275.0,11280
+12-Oct-26, Cold Store J ,Transport,,,,4200
+08/08/2026,Warehouse D,Material,,,,107150
+13-Jul-26, Food Factory B ,Material,,,,"107,537"
+27/07/2026,Pharma Plant A,Labour,11.0,0.7,1321.0,12551
+06-Jul-26,Pharma Plant A,Labour,10.0,0.7,1277.0,"11,410"
+25-Jul-26,Food Factory B,labour,8.0,0.7,619.0,9128
+16-Aug-26,Beverage plant F,Material,,,,77471
+2026-09-21,Car Park G,Transport,,,,1000
+10/08/2026,Food Factory B,Material,,,,"90,057"
+2026-09-24,Laboratory I,Labour,5.0,0.7,457.0,5705
+2026-08-19,Garments Unit C,Material,,,,"60,993"
+23/09/2026,Textile Mill H,material,,,,73731
+05-Oct-26,Laboratory I,Labour,5.0,0.1,349.0,5315
+07-Sep-26,Beverage Plant F,Material,,,,85795
+2026-08-01,FOOD FACTORY B,Material,,,,72950
+25/08/2026,Beverage plant F,transport,,,,900
+2026-09-01,Warehouse D,Labour,10.0,0.2,1459.0,10760
+2026-07-18,Food Factory B,Material,,,,"82,081"
+2026-08-05,Garments Unit C,Labour,9.0,0.3,1555.0,"9,801"
+12/07/2026,Pharma Plant A,Labour,10.0,0.6,1069.0,11280
+29/09/2026,Textile Mill H,Material,,,,59772
+2026-07-30,Food Factory B,Labour,8.0,0.7,744.0,9128
+06-Oct-26,Textile Mill H,Transport,,,,3700
+2026-08-26,Beverage Plant F,Labour,7.0,1.6,547.0,8806
+20/09/2026,Car Park G,Labour,8.0,0.5,828.0,8920
+05-Aug-26,Food Factory B,Material,,,,"66,900"
+2026-08-26,Warehouse D,Material,,,,"70,285"
+18-Aug-26,Hospital E,Material,,,,"47,592"
+03/08/2026, Warehouse D ,Transport,,,,1900
+2026-08-18,Food Factory B,Transport,,,,1900
+2026-09-01,Car Park G,Material,,,,96051
+01-Oct-26,Textile Mill H,Labour,8.0,1.1,1173.0,9544
+2026-10-08,Cold Store J,Labour,7.0,1.1,1260.0,"8,351"
+10/10/2026,Cold Store J,Labour,8.0,0.9,832.0,9336
+10/09/2026,Car Park G,Labour,8.0,0.8,1042.0,9232
+15/07/2026,Food Factory B,Labour,7.0,1.7,588.0,8897
+12-Aug-26,Food Factory B,Material,,,,94210
+2026-10-27,Textile Mill H,Labour,9.0,2.0,1221.0,11790
+31/08/2026,Garments Unit C,Material,,,,48885
+2026-07-27,Food Factory B,Labour,8.0,1.2,1099.0,9648
+12-Sep-26, Car Park G ,Labour,9.0,0.7,1180.0,10269
+07/09/2026,Warehouse D,material,,,,81137
+2026-10-03,Cold Store J,Material,,,,106104
+10/09/2026,Textile Mill H,Labour,9.0,2.8,811.0,"12,726"
+2026-08-16,Food Fctory B,Labour,7.0,1.6,524.0,8806
+12/09/2026,Warehouse D,Material,,,,"97,690"
+16/08/2026,Hospital E,Material,,,,"40,761"
+28-Sep-26, Laboratory I ,Material,,,,51290
+2026-08-22,Garments Unit C,Labour,7.0,0.4,1248.0,"7,714"
+23-Jul-26,Pharma Plant A,Material,,,,91690
+16-Aug-26,Warehouse D,Material,,,,94667
+2026-07-19,Pharma plant A,Material,,,,83726
+13/09/2026,BEVERAGE PLANT F,Material,,,,47104
+2026-08-16,Garments Unit C,Labour,9.0,1.5,1354.0,11205
+17/08/2026,Garments Unit C,Labour,8.0,0.4,1511.0,8816
+29/08/2026,Car Park G,Transport,,,,3400
+23-Sep-26,Car Park G,material,,,,65309
+2026-07-19,Food Factory B,Labour,7.0,0.9,815.0,8169
+24-Aug-26,Beverage Plant F,Transport,,,,1200
+29-Jul-26,Food Fctory B,labour,8.0,1.3,796.0,9752
+11/07/2026,Food Factory B,Labour,8.0,0.3,1200.0,8712
+2026-08-26,BEVERAGE PLANT F,Material,,,,57611
+2026-10-03,LABORATORY I,Labour,7.0,0.4,792.0,7714
+2026-09-09,Textile Mill H,Labour,9.0,3.4,1008.0,13428
+22/07/2026,Garments Unit C,Transport,,,,2600
+2026-07-22,Pharma Plant A,Material,,,,82654
+15-Sep-26,BEVERAGE PLANT F,labour,9.0,0.4,857.0,"9,918"
+05/07/2026,Pharma Plant A,Material,,,,"100,222"
+2026-09-20,Textile Mill H,Transport,,,,900
+06/09/2026,Hospital E,material,,,,"63,455"
+2026-09-23,Cold Store J,Transport,,,,1600
+06-Jul-26, Pharma Plant A ,Material,,,,127329
+2026-09-24,Car Park G,Transport,,,,3300
+2026-08-02,GARMENTS UNIT C,Material,,,,55611
+30/09/2026,Laboratory I,Labour,5.0,0.3,775.0,5445
+2026-09-26,COLD STORE J,Labour,7.0,0.2,794.0,7532
+2026-08-26, Warehouse D ,Labour,9.0,1.3,1500.0,"10,971"
+30/08/2026,Garments Unit C,Material,,,,63678
+25-Aug-26,Car Park G,Material,,,,91060
+11/08/2026,Food Factory B,Labour,9.0,0.4,1024.0,9918
+2026-09-21,BEVERAGE PLANT F,Material,,,,103200
+12/09/2026,Laboratory I,Transport,,,,2500
+2026-07-11,Food Factory B,Transport,,,,"2,900"
+22-Aug-26,Beverage Plant F,Material,,,,"103,924"
+07-Sep-26,Textile Mill H,Material,,,,75254
+17-Aug-26,Warehouse D,Labour,9.0,0.9,1806.0,10503
+13/08/2026,Hospital E,Transport,,,,2400
+23-Sep-26, Car Park G ,Labour,8.0,0.4,1174.0,"8,816"
+27/09/2026,Beverage Plant F,Material,,,,"126,678"
+2026-07-21, Garments Unit C ,material,,,,74724
+26-Jul-26, Food Factory B ,Transport,,,,3500
+20/09/2026,Laboratory I,Labour,4.0,0.3,419.0,"4,356"
+10/10/2026,Textile Mill H,labour,8.0,1.3,810.0,9752
+28/09/2026,Cold Store J,Material,,,,91563
+04-Aug-26,Pharma Plant A,Material,,,,"101,422"
+2026-08-10,Garments Unit C,Material,,,,47467
+11-Jul-26,Pharma Plant A,Labour,9.0,0.8,772.0,10386
+2026-10-18,Textile Mill H,Material,,,,63805
+16-Aug-26,FOOD FACTORY B,Material,,,,"55,239"
+08-Aug-26,Warehouse D,transport,,,,"2,800"
+2026-08-01,FOOD FACTORY B,Labour,7.0,2.0,762.0,"9,170"
+12/09/2026,Textile Mill H,labour,9.0,1.0,1489.0,10620
+15-Sep-26,Laboratory I,labour,5.0,0.3,632.0,5445
+01/08/2026,Garments Unit C,Labour,9.0,0.3,816.0,9801
+2026-09-26,Beverage Plant F,Material,,,,77729
+23-Sep-26,COLD STORE J,Material,,,,97697
+2026-07-20,Food Factory B,Material,,,,73460
+2026-10-27,Textile Mill H,Material,,,,56274
+13/10/2026,Textile Mill H,Labour,7.0,1.7,1283.0,"8,897"
+2026-08-26,Warehouse D,Transport,,,,2000
+13-Jul-26,Pharma Plant A,labour,10.0,0.1,1175.0,10630
+09-Sep-26,Textile Mill H,Material,,,,44780
+2026-07-15,Food Fctory B,Transport,,,,900
+14-Sep-26,WAREHOUSE D,Labour,7.0,0.9,675.0,8169
+26/08/2026,Hospital E,Material,,,,96979
+16/08/2026,Garments Unit C,Material,,,,61474
+17/10/2026,Cold Store J,Material,,,,"91,438"
+15-Aug-26,Garments Unit C,Labour,9.0,0.8,1109.0,10386
+12-Aug-26,Garments Unit C,Material,,,,48356
+11/08/2026,Warehouse D,Labour,11.0,1.6,2147.0,"13,838"
+04-Oct-26,Cold Store J,Labour,8.0,1.4,934.0,9856
+01/10/2026,Cold Store J,Material,,,,67791
+22/09/2026,LABORATORY I,Material,,,,"58,171"
+06/10/2026,Cold Store J,Material,,,,"94,438"
+05-Oct-26,Textile Mill H,Labour,11.0,1.8,1749.0,"14,124"
+29-Sep-26,Cold Store J,Labour,8.0,1.5,919.0,9960
+21-Jul-26,Food Factory B,Labour,7.0,1.1,1013.0,8351
+2026-08-06,Pharma Plant A,Labour,10.0,0.6,1313.0,11280
+15/08/2026,Warehouse D,material,,,,66248
+19-Oct-26,Textile Mill H,material,,,,48965
+02-Sep-26,Warehouse D,Labour,9.0,0.1,763.0,9567
+17-Aug-26,Hospital E,Labour,5.0,2.6,642.0,6940
+2026-07-22,Pharma Plant A,Material,,,,82654
+11/10/2026,Cold Store J,Labour,8.0,1.1,1002.0,9544
+21-Sep-26,Car Park G,Labour,8.0,0.3,1255.0,8712
+15/07/2026,Food Factory B,Material,,,,60137
+09-Sep-26,BEVERAGE PLANT F,Labour,9.0,0.5,921.0,"10,035"
+2026-08-24,Garments Unit C,Labour,7.0,0.3,1192.0,7623
+13/09/2026,Car Park G,Labour,8.0,0.1,1516.0,8504
+2026-10-08, Textile Mill H ,Labour,7.0,3.5,1292.0,10535
+2026-10-20,Textile Mill H,Labour,8.0,1.0,1572.0,9440
+05-Aug-26,Garments Unit C,Material,,,,"73,100"
+14/09/2026,Textile Mill H,Labour,9.0,0.6,2267.0,10152
+01-Aug-26,Pharma Plant A,Labour,10.0,0.4,1078.0,"11,020"
+17-Aug-26,Beverage Plant F,Material,,,,"137,630"
+2026-08-09,Warehouse D,Transport,,,,"3,700"
+2026-08-16,Food Fctory B,Labour,7.0,1.6,524.0,8806
+30/08/2026,Beverage plant F,Material,,,,96032
+30/07/2026,PHARMA PLANT A,Labour,8.0,0.2,891.0,8608
+24-Aug-26,Hospital E,Labour,7.0,2.7,804.0,9807
+03-Oct-26,Laboratory I,Material,,,,77383
+26/09/2026,Textile Mill H,Labour,9.0,1.0,1119.0,"10,620"
+2026-08-08,Food Factory B,Material,,,,83862
+13/08/2026,GARMENTS UNIT C,Labour,8.0,1.0,1533.0,"9,440"
+08/10/2026,TEXTILE MILL H,Material,,,,57944
+04-Aug-26, Garments Unit C ,Labour,8.0,0.2,1141.0,8608
+30-Sep-26, Car Park G ,Labour,9.0,0.3,1532.0,9801
+29/09/2026,Laboratory I,Labour,6.0,0.4,727.0,6612
+22/07/2026, Garments Unit C ,Labour,8.0,1.2,1570.0,"9,648"
+16-Sep-26,Laboratory I,Labour,4.0,0.4,543.0,4408
+13-Oct-26,Textile Mill H,Material,,,,"56,259"
+21-Jul-26,Garments Unit C,labour,9.0,0.6,1716.0,10152
+2026-07-26,Pharma Plant A,Labour,10.0,0.4,1374.0,"11,020"
+12-Oct-26,Textile Mill H,Labour,7.0,1.7,1345.0,8897
+03/08/2026,Food Factory B,Material,,,,43301
+20-Aug-26,Hospital E,Labour,5.0,3.2,666.0,7330
+17/10/2026,Textile Mill H,Labour,9.0,0.6,1561.0,10152
+06/09/2026,Hospital E,labour,5.0,1.6,536.0,"6,290"
+14/10/2026,Cold Store J,labour,7.0,1.1,570.0,8351
+2026-10-14,Cold Store J,Material,,,,"59,386"
+08/08/2026,Food Fctory B,Labour,7.0,1.3,819.0,8533
+2026-08-05,Pharma Plant A,material,,,,"66,960"
+13-Sep-26,LABORATORY I,material,,,,44652
+27-Sep-26,Car Park G,Labour,8.0,0.2,1329.0,8608
+2026-08-23,Warehouse D,Transport,,,,4300
+13/09/2026,Warehouse D,Labour,10.0,0.5,1973.0,"11,150"
+2026-08-16,Hospital E,Labour,5.0,0.8,342.0,
+22/09/2026,Laboratory I,labour,5.0,0.1,618.0,5315
+24/09/2026,Cold Store J,labour,8.0,1.2,890.0,"9,648"
+19-Aug-26, Beverage Plant F ,Transport,,,,2100
+15/09/2026,Car Park G,Labour,10.0,0.9,1612.0,"11,670"
+08-Sep-26,Warehouse D,material,,,,63379
+14/10/2026,Cold Store J,Transport,,,,
+28/07/2026,Food Fctory B,Material,,,,126554
+2026-10-01,Laboratory I,Material,,,,59957
+2026-08-12,Warehouse D,Labour,10.0,0.2,1889.0,"10,760"
+2026-08-05,Warehouse D,Material,,,,"106,887"
+2026-09-17,Laboratory I,Labour,6.0,0.1,699.0,6378
+17-Sep-26,Textile Mill H,material,,,,"56,334"
+2026-07-28,Food Factory B,Labour,8.0,1.1,1180.0,"9,544"
+2026-08-19,Beverage Plant F,Material,,,,"103,529"
+20-Sep-26,Textile Mill H,Labour,9.0,0.4,1381.0,9918
+2026-07-20,FOOD FACTORY B,Labour,9.0,1.4,738.0,11088
+2026-08-19,HOSPITAL E,Labour,6.0,2.8,606.0,"8,484"
+12-Aug-26,Hospital E,Labour,7.0,2.6,770.0,"9,716"
+2026-08-18,Beverage Plant F,Labour,8.0,0.6,698.0,9024
+2026-10-28, Textile Mill H ,Labour,8.0,1.4,309.0,"9,856"
+2026-09-02,Garments Unit C,Material,,,,56026
+22/08/2026,Warehouse D,Labour,10.0,1.5,1824.0,12450
+09-Sep-26,Warehouse D,Transport,,,,2100
+06-Aug-26,Warehouse D,Labour,11.0,0.5,2243.0,12265
+2026-07-27,Food Factory B,material,,,,111428
+01/10/2026,Laboratory I,Labour,6.0,0.2,600.0,"6,456"
+2026-09-26,COLD STORE J,Labour,7.0,0.2,794.0,7532
+13-Sep-26,Car Park G,Material,,,,89495
+03/08/2026,Garments Unit C,Labour,9.0,0.9,1656.0,10503
+2026-09-02,Car Park G,Labour,8.0,1.6,1267.0,
+2026-08-26,Car Park G,Labour,7.0,2.7,1575.0,9807
+2026-08-29,Hospital E,Labour,7.0,1.8,816.0,8988
+24-Sep-26,LABORATORY I,Material,,,,43673
+23/07/2026,Pharma Plant A,Transport,,,,"3,400"
+18/08/2026,Warehouse D,Labour,9.0,0.8,1563.0,"10,386"
+2026-09-14,Car Park G,Labour,9.0,0.1,1806.0,9567
+2026-07-30, Garments Unit C ,Labour,8.0,0.8,1233.0,9232
+01-Aug-26,Warehouse D,Labour,9.0,1.1,1107.0,10737
+2026-07-07,Pharma Plant A,Material,,,,
+2026-09-10,Warehouse D,Transport,,,,1200
+06/09/2026, Car Park G ,Material,,,,43323
+2026-08-06,Pharma plant A,Transport,,,,"3,500"
+02/08/2026,Food Factory B,Material,,,,93431
+01-Sep-26,Hospital E,Labour,6.0,4.3,836.0,9654
+2026-07-07,Pharma Plant A,Labour,9.0,0.3,903.0,9801
+16/09/2026,Laboratory I,Material,,,,51091
+16-Sep-26, Car Park G ,Material,,,,"39,316"
+2026-08-10,Hospital E,material,,,,56990
+19-Aug-26,Pharma plant A,material,,,,"41,656"
+23-Aug-26,Hospital E,Labour,6.0,1.7,508.0,7626
+2026-08-22,Hospital E,Labour,6.0,0.9,571.0,"7,002"
+11-Aug-26,Pharma Plant A,Material,,,,"77,355"
+02-Sep-26,Beverage plant F,Labour,9.0,0.4,864.0,9918
+05-Sep-26,Warehouse D,Material,,,,85240
+2026-07-28,Pharma Plant A,Labour,9.0,0.8,658.0,"10,386"
+2026-08-23,Garments Unit C,transport,,,,"2,400"
+2026-08-06,Food Factory B,labour,7.0,1.3,808.0,"8,533"
+2026-10-18,Cold Store J,Material,,,,"56,141"
+2026-08-01,Pharma Plant A,Material,,,,96681
+23/09/2026,Beverage Plant F,Material,,,,"66,977"
+02-Sep-26,BEVERAGE PLANT F,Transport,,,,"1,200"
+2026-09-16,Car Park G,Labour,8.0,1.7,721.0,10168
+30-Jul-26,Pharma Plant A,Transport,,,,"4,200"
+2026-08-23,Beverage Plant F,Transport,,,,1000
+2026-10-12,Cold Store J,Material,,,,64776
+29-Aug-26,Beverage Plant F,Labour,9.0,0.2,899.0,"9,684"
+22-Oct-26,Textile Mill H,Material,,,,81410
+12/09/2026,Textile Mill H,Material,,,,"71,077"
+02/09/2026,Warehouse D,Transport,,,,1100
+22-Sep-26,Cold Store J,Material,,,,98558
+2026-09-20,CAR PARK G,Material,,,,45329
+15/08/2026,Hospital E,Labour,6.0,1.5,760.0,7470
+16/07/2026,Pharma Plant A,Labour,10.0,0.2,1006.0,10760
+27-Jul-26,Pharma plant A,Material,,,,121695
+17-Aug-26,Food Factory B,Transport,,,,1100
+20/10/2026,Textile Mill H,Transport,,,,800
+2026-08-02,Pharma plant A,Material,,,,124482
+17-Aug-26,Hospital E,Material,,,,77965
+2026-08-09,Food Fctory B,Labour,8.0,0.2,545.0,"8,608"
+23-Aug-26,CAR PARK G,Material,,,,97005
+2026-09-24,Cold Store J,material,,,,89048
+2026-08-11,Food Factory B,Transport,,,,1500
+2026-08-20,GARMENTS UNIT C,Labour,9.0,0.7,2161.0,10269
+16/09/2026,TEXTILE MILL H,Material,,,,51205
+10/08/2026,Food Factory B,Transport,,,,2400
+28/09/2026,Textile Mill H,labour,8.0,1.1,935.0,9544
+27-Aug-26,Warehouse D,Material,,,,"49,575"
+19/08/2026,Beverage plant F,Labour,9.0,0.2,1091.0,"9,684"
+09/08/2026,Hospital E,Labour,5.0,4.2,423.0,7980
+2026-09-24,Car Park G,Material,,,,73157
+15-Aug-26, Beverage Plant F ,Labour,9.0,0.7,1030.0,10269
+27-Sep-26,Textile Mill H,Material,,,,"54,113"
+2026-07-18,Garments Unit C,Material,,,,42739
+04-Oct-26, Textile Mill H ,Labour,8.0,1.6,1053.0,"10,064"
+23/08/2026,Beverage Plant F,Material,,,,114808
+2026-09-29,Laboratory I,Material,,,,71534
+30-Jul-26,Pharma Plant A,Material,,,,84599
+2026-10-05,Textile Mill H,Material,,,,"85,201"
+22-Aug-26,Beverage Plant F,labour,9.0,1.1,957.0,
+2026-08-15,Food Factory B,Material,,,,87346
+2026-09-24,Textile Mill H,Labour,8.0,1.9,1065.0,10376
+15/09/2026,TEXTILE MILL H,Labour,8.0,1.8,1440.0,10272
+21/09/2026, Laboratory I ,Material,,,,67481
+2026-09-08,Hospital E,Labour,7.0,2.1,792.0,9261
+15/07/2026,Pharma Plant A,Material,,,,"112,155"
+2026-08-13,Warehouse D,Labour,10.0,0.8,1871.0,11540
+12-Sep-26,LABORATORY I,Material,,,,"37,956"
+14/10/2026,Textile Mill H,Material,,,,"78,756"
+12-Jul-26,Pharma plant A,transport,,,,"3,700"
+2026-10-26,Textile Mill H,material,,,,64049
+2026-08-20,Warehouse D,Material,,,,"92,479"
+25-Aug-26,Garments Unit C,Labour,7.0,0.4,1344.0,7714
+10-Aug-26, Garments Unit C ,Transport,,,,"4,200"
+2026-08-16,PHARMA PLANT A,Material,,,,148818
+2026-09-08,Beverage plant F,Material,,,,"115,050"
+2026-09-02, Hospital E ,Labour,5.0,0.5,652.0,5575
+30/08/2026,Car Park G,Labour,8.0,0.2,1103.0,"8,608"
+23-Sep-26,Textile Mill H,Labour,9.0,1.5,1854.0,11205
+09/08/2026,Garments Unit C,Material,,,,39803
+2026-09-16,Car Park G,Labour,8.0,1.7,721.0,10168
+2026-08-23,CAR PARK G,Labour,7.0,1.7,1757.0,"8,897"
+05-Sep-26,Hospital E,Labour,6.0,2.6,624.0,8328
+06/08/2026, Garments Unit C ,Material,,,,73318
+19/10/2026,TEXTILE MILL H,Labour,9.0,0.5,1089.0,"10,035"
+23-Aug-26,BEVERAGE PLANT F,Labour,8.0,0.3,1190.0,8712
+20-Sep-26,Beverage Plant F,Material,,,,"139,948"
+2026-10-19,Cold Store J,Labour,7.0,0.5,641.0,7805
+16/08/2026,Beverage Plant F,labour,8.0,0.5,824.0,8920
+2026-09-28,TEXTILE MILL H,Material,,,,39074
+25-Jul-26,Garments Unit C,Labour,9.0,0.1,1322.0,"9,567"
+14/10/2026,Textile Mill H,Transport,,,,2200
+08-Aug-26,Warehouse D,Labour,9.0,2.1,2431.0,"11,907"
+05/08/2026,Pharma Plant A,Labour,9.0,0.6,678.0,"10,152"
+10/10/2026,Cold Store J,material,,,,87747
+08-Aug-26,Pharma Plant A,Labour,10.0,0.1,794.0,"10,630"
+2026-09-06,Hospital E,Transport,,,,2400
+30-Aug-26,Hospital E,Labour,5.0,0.4,375.0,5510
+13-Aug-26,Pharma Plant A,labour,9.0,0.7,1147.0,"10,269"
+29/09/2026,Cold Store J,Transport,,,,"1,000"
+2026-09-16,Beverage plant F,transport,,,,"1,400"
+2026-10-17,COLD STORE J,labour,8.0,0.6,875.0,9024
+2026-07-11,Pharma Plant A,Material,,,,77598
+01/10/2026,Cold Store J,Transport,,,,4400
+21-Sep-26, Textile Mill H ,Labour,9.0,6.0,1402.0,"16,470"
+22/08/2026,Car Park G,Labour,8.0,0.5,1467.0,8920
+07/09/2026,Beverage Plant F,Labour,9.0,1.5,965.0,11205
+2026-08-26,Hospital E,Labour,6.0,1.9,863.0,7782
+20-Aug-26,Beverage Plant F,Labour,7.0,0.9,721.0,8169
+2026-08-25,Garments Unit C,Material,,,,
+15/09/2026,TEXTILE MILL H,material,,,,"62,350"
+2026-07-30,Food Factory B,Material,,,,75710
+20-Oct-26,Textile Mill H,Material,,,,"69,501"
+31/08/2026,Hospital E,Transport,,,,3300
+18/07/2026,Pharma Plant A,Material,,,,119878
+19-Jul-26,Garments Unit C,Labour,9.0,0.5,1417.0,"10,035"
+11-Aug-26,Garments Unit C,Material,,,,53474
+25-Aug-26, Hospital E ,Material,,,,85895
+2026-09-15,Warehouse D,material,,,,"124,957"
+2026-10-08,Cold Store J,Material,,,,123757
+24-Aug-26,Beverage Plant F,Labour,8.0,0.4,763.0,8816
+2026-07-14, Food Factory B ,Material,,,,90431
+27-Aug-26,Beverage Plant F,material,,,,"79,668"
+25-Aug-26,Warehouse D,Material,,,,89162
+2026-09-01,Garments Unit C,labour,8.0,0.2,1686.0,"8,608"
+15/10/2026,Cold Store J,labour,7.0,1.0,1157.0,8260
+2026-09-24,Car Park G,Labour,9.0,1.4,1470.0,"11,088"
+18/08/2026,Hospital E,Transport,,,,3400
+05-Sep-26, Car Park G ,Material,,,,"59,583"
+03/09/2026,Car Park G,Material,,,,112510
+18-Aug-26,GARMENTS UNIT C,Material,,,,68972
+07/09/2026,Hospital E,Labour,4.0,1.6,330.0,"5,032"
+20/09/2026,Car Park G,Transport,,,,"3,500"
+2026-10-22,Textile Mill H,Labour,8.0,3.5,1800.0,"12,040"
+29-Jul-26,Garments Unit C,Transport,,,,"1,400"
+20/08/2026,Beverage Plant F,Material,,,,
+21-Sep-26,Cold Store J,Transport,,,,4300
+2026-08-13,Pharma Plant A,Material,,,,111417
+22/07/2026,Food Factory B,Labour,9.0,1.3,1085.0,"10,971"
+11/07/2026,FOOD FACTORY B,Material,,,,124491
+27-Aug-26,Beverage Plant F,Labour,9.0,1.0,830.0,10620
+25-Aug-26,Car Park G,Labour,9.0,1.1,1733.0,"10,737"
+2026-09-09,Beverage Plant F,Material,,,,"92,248"
+13-Aug-26,Food Factory B,Transport,,,,"2,100"
+03/10/2026,Cold Store J,Labour,8.0,1.0,1056.0,9440
+22-Jul-26,Garments Unit C,Material,,,,70144
+2026-09-27,COLD STORE J,Material,,,,"87,764"
+05-Oct-26,Laboratory I,material,,,,"29,443"
+2026-08-19,Pharma Plant A,Labour,11.0,0.2,371.0,11836
+2026-09-16,Warehouse D,material,,,,21260
+23-Aug-26,Warehouse D,Labour,9.0,0.3,1541.0,9801
+29-Aug-26,Garments Unit C,Material,,,,"54,197"
+14/09/2026,Warehouse D,Material,,,,"29,361"
+02/08/2026,Food Factory B,Labour,8.0,1.8,898.0,"10,272"
+2026-09-19,Cold Store J,Material,,,,"84,114"
+2026-08-02,Warehouse D,Material,,,,44256
+15-Aug-26,Hospital E,Transport,,,,3700
+2026-10-18, Textile Mill H ,Labour,9.0,4.6,1465.0,14832
+17/08/2026,Pharma Plant A,Labour,10.0,0.3,1293.0,10890
+22-Oct-26,Textile Mill H,Material,,,,81410
+04/08/2026,WAREHOUSE D,labour,10.0,1.2,1925.0,12060
+24/08/2026,BEVERAGE PLANT F,Material,,,,83998
+10-Oct-26,Cold Store J,Transport,,,,2200
+04-Oct-26,LABORATORY I,Transport,,,,2000
+22-Aug-26,Car Park G,Material,,,,84556
+29-Jul-26,GARMENTS UNIT C,Material,,,,"88,400"
+24-Aug-26,Hospital E,Material,,,,"97,809"
+03-Sep-26, Warehouse D ,Material,,,,97676
+2026-09-16,Warehouse D,Labour,9.0,0.6,466.0,10152
+15-Jul-26,Pharma Plant A,Labour,10.0,0.8,1166.0,"11,540"
+06-Sep-26,Warehouse D,Material,,,,53879
+12/10/2026,Cold Store J,Labour,7.0,2.0,618.0,"9,170"
+2026-09-01,Warehouse D,Material,,,,"68,392"
+19/08/2026,Warehouse D,Transport,,,,"2,100"
+2026-09-02,Car Park G,Labour,8.0,1.6,1267.0,
+2026-09-10,Warehouse D,Labour,10.0,1.9,2294.0,12970
+2026-10-20,Cold Store J,Labour,8.0,0.6,85.0,9024
+18-Aug-26,Garments Unit C,Labour,7.0,2.7,1685.0,9807
+2026-08-24,Warehouse D,Labour,11.0,2.2,1930.0,14696
+2026-09-24,Laboratory I,Transport,,,,"3,300"
+30/08/2026,GARMENTS UNIT C,Labour,9.0,1.1,1466.0,10737
+12/07/2026,Food Factory B,Labour,7.0,0.2,760.0,7532
+26/09/2026,Textile Mill H,Transport,,,,1500
+27/09/2026,Cold Store J,Labour,7.0,1.1,856.0,"8,351"
+04/10/2026,Laboratory I,Labour,5.0,0.6,579.0,"5,640"
+17-Aug-26,Pharma Plant A,Material,,,,113011
+2026-09-22,Beverage Plant F,Labour,9.0,0.4,934.0,"9,918"
+31-Aug-26,WAREHOUSE D,Labour,8.0,0.6,1489.0,"9,024"
+2026-09-27,Car Park G,Material,,,,74722
+08-Sep-26,Hospital E,Material,,,,94315
+05-Oct-26,Cold Store J,material,,,,"88,301"
+2026-09-20,TEXTILE MILL H,Material,,,,60331
+06-Sep-26,Beverage Plant F,Material,,,,93024
+09/09/2026,Car Park G,labour,8.0,0.3,1630.0,"8,712"
+07/10/2026,Cold Store J,Material,,,,"89,541"
+24/10/2026,Textile Mill H,material,,,,62407
+2026-08-29, Garments Unit C ,Labour,8.0,1.0,1224.0,"9,440"
+17/08/2026, Warehouse D ,Material,,,,"88,043"
+26/07/2026,Garments Unit C,Material,,,,61198
+02/08/2026,Food Factory B,Transport,,,,"1,800"
+2026-07-23,Food Factory B,Material,,,,"95,477"
+10-Sep-26,Beverage Plant F,Material,,,,64745
+18/07/2026,Food Factory B,Labour,7.0,0.6,766.0,7896
+15-Aug-26,Pharma Plant A,Labour,9.0,0.6,991.0,10152
+20/09/2026, Laboratory I ,Transport,,,,1900
+21/09/2026,Beverage plant F,Labour,8.0,0.2,1007.0,8608
+2026-09-05,Beverage Plant F,Labour,8.0,1.1,730.0,9544
+2026-09-22,Textile Mill H,Labour,8.0,0.1,1415.0,"8,504"
+09-Aug-26,Pharma Plant A,Labour,9.0,0.2,1241.0,"9,684"
+04/08/2026,Pharma plant A,Transport,,,,900
+2026-10-18,Textile Mill H,Material,,,,63805
+01-Aug-26, Warehouse D ,Material,,,,"48,517"
+2026-08-20,Hospital E,Material,,,,"83,185"
+09-Aug-26,Food Factory B,Material,,,,48083
+2026-07-23,Garments Unit C,Labour,9.0,0.4,986.0,"9,918"
+06-Oct-26,Cold Store J,Labour,8.0,3.4,913.0,11936
+21/07/2026,Garments Unit C,Transport,,,,2900
+2026-07-28, Pharma Plant A ,Material,,,,59704
+23-Jul-26,Pharma plant A,Labour,9.0,0.2,899.0,9684
+01/09/2026,HOSPITAL E,Material,,,,"102,487"
+2026-09-20,Cold Store J,Material,,,,119261
+02-Aug-26,Garments Unit C,Labour,8.0,0.5,1292.0,8920
+11/08/2026,Hospital E,Labour,6.0,1.3,632.0,"7,314"
+2026-08-25,Beverage Plant F,Material,,,,78150
+29-Aug-26,Beverage Plant F,Material,,,,89296
+23-Sep-26,Beverage Plant F,Labour,9.0,1.2,665.0,10854
+09/08/2026,Pharma Plant A,Material,,,,125416
+2026-08-23,Garments Unit C,Labour,8.0,0.7,1547.0,9128
+07-Sep-26,Car Park G,Transport,,,,4200
+16-Aug-26,Warehouse D,Labour,9.0,1.4,2045.0,11088
+19/09/2026,CAR PARK G,Labour,10.0,2.0,1628.0,"13,100"
+2026-10-08,Cold Store J,Material,,,,123757
+19/10/2026,Cold Store J,Material,,,,65508
+2026-07-09,Pharma Plant A,Labour,9.0,0.2,836.0,9684
+06-Sep-26, Beverage Plant F ,Labour,8.0,0.4,970.0,8816
+25-Aug-26,Beverage Plant F,labour,9.0,0.6,911.0,10152
+2026-08-17,Food Factory B,Labour,7.0,2.6,845.0,"9,716"
+04/08/2026,Warehouse D,Material,,,,"81,717"
+2026-08-24,Garments Unit C,Transport,,,,2300
+26/08/2026,Hospital E,Material,,,,96979
+2026-09-16,Textile Mill H,Labour,7.0,2.4,1241.0,9534
+2026-10-05,Cold Store J,Labour,8.0,1.0,891.0,9440
+15/09/2026,CAR PARK G,Transport,,,,1200
+08/08/2026,Garments Unit C,Labour,9.0,1.4,1100.0,11088
+2026-09-05,Hospital E,Material,,,,"75,991"
+08/08/2026,Hospital E,Material,,,,81437
+07/10/2026,Cold Store J,Transport,,,,
+06/08/2026,Pharma plant A,Material,,,,135732
+2026-09-17,Car Park G,Labour,8.0,0.5,1971.0,8920
+14/07/2026,Pharma Plant A,Labour,9.0,0.2,1248.0,"9,684"
+10-Aug-26,Pharma Plant A,Material,,,,89239
+01/09/2026, Car Park G ,Labour,10.0,1.3,1663.0,12190
+2026-07-30,Garments Unit C,Material,,,,"57,670"
+17/10/2026,Cold Store J,Transport,,,,900
+2026-07-26,FOOD FACTORY B,Labour,8.0,0.3,773.0,8712
+2026-08-12,Garments Unit C,Labour,9.0,0.8,1003.0,"10,386"
+25/07/2026,Pharma Plant A,Material,,,,88019
+2026-09-22,Beverage Plant F,Material,,,,91133
+13/09/2026,Car Park G,Transport,,,,2100
+2026-09-15,Car Park G,material,,,,91176
+21/10/2026,Textile Mill H,Material,,,,55126
+2026-08-10, Hospital E ,Transport,,,,4400
+2026-07-30,Garments Unit C,Material,,,,"57,670"
+2026-08-24, Car Park G ,Material,,,,74964
+06/07/2026,Pharma Plant A,Transport,,,,"3,900"
+10/09/2026,Beverage Plant F,Labour,7.0,0.2,653.0,7532
+15/10/2026,Cold Store J,material,,,,111867
+07/10/2026,TEXTILE MILL H,Material,,,,38301
+2026-09-24,Textile Mill H,Transport,,,,"1,800"
+2026-08-27,Garments Unit C,Material,,,,71729
+05/08/2026,Warehouse D,Labour,10.0,0.3,2302.0,"10,890"
+2026-09-22,Car Park G,Labour,9.0,0.8,1492.0,10386
+23-Sep-26,COLD STORE J,Labour,6.0,1.0,975.0,7080
+13/07/2026,Food Factory B,Labour,8.0,0.8,1074.0,9232
+22-Aug-26, Beverage Plant F ,Transport,,,,800
+25-Aug-26,Warehouse D,Labour,10.0,4.0,2001.0,15700
+2026-09-09,Hospital E,Labour,4.0,1.3,184.0,4876
+13/08/2026,Warehouse D,Material,,,,85557
+2026-09-09,Hospital E,Transport,,,,2000
+2026-10-27,Textile Mill H,Material,,,,56274
+10/09/2026,Hospital E,Material,,,,58036
+27-Aug-26,Warehouse D,labour,10.0,1.1,1156.0,"11,930"
+25/08/2026,Hospital E,Labour,7.0,4.3,724.0,"11,263"
+31-Aug-26,Garments Unit C,labour,8.0,0.5,1092.0,8920
+09/09/2026,Car Park G,Transport,,,,2200
+28/09/2026, Car Park G ,Labour,8.0,0.3,947.0,8712
+19-Oct-26,Textile Mill H,material,,,,48965
+2026-08-03,Warehouse D,Material,,,,60260
+04/10/2026, Textile Mill H ,Material,,,,49240
+2026-09-05,Car Park G,Labour,8.0,1.5,1108.0,9960
+26/09/2026,Laboratory I,material,,,,52262
+24-Sep-26,Cold Store J,transport,,,,"3,600"
+2026-08-13,Garments Unit C,Material,,,,63603
+20/08/2026,Garments Unit C,Material,,,,97238
+15-Aug-26,Food Fctory B,labour,7.0,0.6,859.0,"7,896"
+15/09/2026,Beverage Plant F,Material,,,,78156
+31-Aug-26,Warehouse D,Material,,,,68687
+05-Sep-26,Hospital E,Transport,,,,1100
+29/08/2026,Car Park G,Material,,,,69906
+2026-08-12,FOOD FACTORY B,Labour,7.0,2.3,925.0,9443
+06-Aug-26,Food Factory B,Transport,,,,3900
+2026-08-11,Garments Unit C,Labour,10.0,0.2,1211.0,10760
+19/08/2026,Pharma Plant A,Transport,,,,2500
+2026-08-09,Garments Unit C,Labour,7.0,0.5,848.0,7805
+2026-09-26,Car Park G,Labour,9.0,1.4,868.0,11088
+31-Aug-26,BEVERAGE PLANT F,labour,8.0,0.4,1229.0,8816
+2026-08-16,Hospital E,Transport,,,,1500
+27-Sep-26,Car Park G,Transport,,,,800
+19/09/2026,Cold Store J,Labour,8.0,1.7,815.0,10168
+21/07/2026,Pharma Plant A,Labour,9.0,0.1,924.0,9567
+2026-08-06,Garments Unit C,Labour,9.0,0.1,1597.0,"9,567"
+2026-08-08,PHARMA PLANT A,Material,,,,84439
+08/08/2026,Garments Unit C,Material,,,,"49,219"
+04-Aug-26, Garments Unit C ,Material,,,,49410
+30-Sep-26,Cold Store J,material,,,,92599
+19/08/2026,Hospital E,Material,,,,"72,128"
+2026-09-24,Laboratory I,Labour,5.0,0.7,457.0,5705
+16-Sep-26,Warehouse D,Transport,,,,2000
+2026-07-09,Pharma Plant A,Material,,,,86443
+26/09/2026,Laboratory I,labour,4.0,0.1,500.0,4252
+05-Sep-26,Warehouse D,Transport,,,,1700
+27-Jul-26,Garments Unit C,Material,,,,"70,371"
+15-Aug-26, Garments Unit C ,Material,,,,47050
+02/09/2026,Hospital E,Material,,,,82736
+28/09/2026,Laboratory I,Labour,6.0,0.2,519.0,6456
+30/09/2026,Car Park G,Transport,,,,"1,500"
+15-Oct-26,Textile Mill H,Labour,8.0,3.2,1576.0,11728
+12-Aug-26,Warehouse D,Material,,,,"86,915"
+2026-08-04, Pharma Plant A ,Labour,10.0,0.5,1013.0,11150
+2026-09-30,Car Park G,Material,,,,"87,800"
+09-Jul-26,Pharma Plant A,Transport,,,,"3,800"
+09/09/2026,Hospital E,material,,,,22634
+2026-07-12,Pharma Plant A,Material,,,,105876
+15-Sep-26,LABORATORY I,Material,,,,"57,940"
+2026-09-08, Warehouse D ,Labour,11.0,0.5,1364.0,12265
+2026-08-01,Garments Unit C,Material,,,,"35,442"
+18/08/2026,Pharma Plant A,Labour,9.0,0.2,832.0,"9,684"
+2026-08-18,WAREHOUSE D,Material,,,,70124
+2026-09-05,Warehouse D,Labour,10.0,0.6,1904.0,11280
+13/08/2026, Hospital E ,Material,,,,"81,569"
+06-Sep-26,Warehouse D,Labour,9.0,0.7,1212.0,"10,269"
+30/08/2026,Beverage Plant F,Labour,8.0,1.0,901.0,9440
+22-Oct-26,Textile Mill H,Transport,,,,"1,000"
+03-Sep-26,Car Park G,Labour,8.0,1.2,2059.0,9648
+26/09/2026,Car Park G,Material,,,,46235
+18/10/2026,Textile Mill H,Transport,,,,"2,700"
+2026-07-20,Pharma Plant A,Labour,9.0,0.7,943.0,"10,269"
+13/10/2026,Cold Store J,Labour,10.0,0.4,819.0,11020
+2026-09-29,Textile Mill H,Labour,9.0,4.6,1425.0,"14,832"
+2026-10-06,Textile Mill H,Material,,,,54658
+2026-08-17,Food Factory B,Labour,7.0,2.6,845.0,"9,716"
+27-Sep-26,Laboratory I,Labour,6.0,0.4,544.0,6612
+27-Sep-26,Laboratory I,Material,,,,50641
+27/08/2026,Hospital E,Labour,4.0,2.4,328.0,5448
+19-Sep-26,Laboratory I,Material,,,,56185
+2026-09-30,Cold Store J,Transport,,,,4200
+2026-07-28,Garments Unit C,Material,,,,"63,633"
+2026-08-10,Warehouse D,labour,8.0,0.4,1524.0,"8,816"
+2026-09-19,CAR PARK G,Material,,,,86930
+2026-10-04,Laboratory I,Material,,,,"53,914"
+2026-09-19,Beverage Plant F,Material,,,,120216
+2026-10-04,Cold Store J,Material,,,,95239
+23-Sep-26,Laboratory I,Transport,,,,1000
+22/09/2026,Cold Store J,Labour,8.0,0.6,999.0,9024
+2026-08-06,Pharma Plant A,Labour,10.0,0.6,1313.0,11280
+30/08/2026,Beverage Plant F,Labour,8.0,1.0,901.0,9440
+08-Sep-26, Beverage Plant F ,Labour,9.0,0.2,1058.0,"9,684"
+2026-09-21,Cold Store J,Labour,8.0,0.3,914.0,8712
+11-Oct-26,COLD STORE J,material,,,,105393
+2026-07-29,FOOD FACTORY B,Material,,,,80349
+2026-08-02,Pharma Plant A,Transport,,,,1600
+2026-10-17,Textile Mill H,Material,,,,"72,062"
+16-Jul-26,Pharma Plant A,Material,,,,"93,984"
+12-Jul-26,Food Factory B,Transport,,,,3800
+24/08/2026, Car Park G ,Labour,9.0,0.9,1438.0,10503
+21-Sep-26,Car Park G,Material,,,,"64,918"
+11-Aug-26, Warehouse D ,Material,,,,100193
+2026-09-24, Beverage Plant F ,Material,,,,"140,735"
+15/09/2026,Warehouse D,Labour,9.0,0.7,2502.0,10269
+19-Aug-26,WAREHOUSE D,Material,,,,67794
+29-Sep-26,CAR PARK G,Labour,9.0,1.3,1633.0,10971
+24-Aug-26,Garments Unit C,material,,,,53822
+30/08/2026,Car Park G,Material,,,,"58,983"
+2026-09-03,Beverage Plant F,Material,,,,105743
+15/08/2026,Beverage Plant F,Transport,,,,"1,400"
+24-Sep-26,Textile Mill H,Material,,,,46521
+2026-09-01, Beverage Plant F ,Material,,,,79787
+14/07/2026,Pharma Plant A,Material,,,,111900
+03-Aug-26,Pharma Plant A,Material,,,,"128,828"
+2026-08-06,Food Factory B,Material,,,,82843
+05/09/2026,Beverage Plant F,material,,,,74372
+17/09/2026,Laboratory I,Material,,,,64831
+30-Sep-26,Cold Store J,Labour,6.0,1.0,944.0,"7,080"
+26/08/2026,Garments Unit C,Material,,,,49225
+2026-07-29,Pharma Plant A,Material,,,,121681
+19-Aug-26,Garments Unit C,Labour,8.0,0.2,1311.0,8608
+17-Aug-26,Food Factory B,material,,,,"84,696"
+21-Jul-26,Pharma Plant A,Material,,,,"84,534"
+2026-07-18,Garments Unit C,labour,7.0,0.4,860.0,7714
+11/10/2026,Textile Mill H,Material,,,,59770
+2026-09-23,Laboratory I,Material,,,,47330
+22-Jul-26,Food Factory B,Transport,,,,1400
+02/08/2026, Warehouse D ,Labour,8.0,0.3,945.0,8712
+2026-07-26,Pharma Plant A,Material,,,,135771
+15-Aug-26,Warehouse D,Labour,9.0,0.2,1406.0,"9,684"
+2026-08-10, Pharma Plant A ,Labour,9.0,0.6,907.0,"10,152"
+14-Sep-26, Laboratory I ,Labour,5.0,0.6,570.0,5640
+08/08/2026,Hospital E,Labour,6.0,1.6,677.0,"7,548"
+04-Aug-26, Garments Unit C ,Labour,8.0,0.2,1141.0,8608
+31/08/2026,Garments Unit C,Transport,,,,1700
+20/08/2026,Warehouse D,labour,9.0,0.2,2207.0,9684
+19-Sep-26,Laboratory I,Labour,4.0,0.4,600.0,"4,408"
+2026-08-17,Beverage Plant F,Labour,10.0,0.5,1477.0,"11,150"
+15-Sep-26,Beverage Plant F,Transport,,,,"4,200"
+12/09/2026,Beverage Plant F,Labour,6.0,1.1,794.0,"7,158"
+2026-07-20,Pharma Plant A,Material,,,,95448
+08/07/2026,Pharma plant A,Labour,9.0,0.7,1050.0,10269
+15-Oct-26,Textile Mill H,Material,,,,"67,628"
+2026-08-11,Food Factory B,Material,,,,"94,688"
+06-Aug-26, Warehouse D ,Material,,,,103669
+11-Aug-26, Warehouse D ,Material,,,,100193
+2026-09-07,Textile Mill H,Transport,,,,"2,700"
+13/09/2026,Textile Mill H,Labour,8.0,0.4,1300.0,8816
+03/08/2026,Warehouse D,Labour,9.0,0.9,1270.0,"10,503"
+01/10/2026,Cold Store J,Labour,7.0,2.1,694.0,9261
+28/09/2026,Car Park G,Material,,,,"48,982"
+05-Sep-26,Beverage Plant F,transport,,,,"3,200"
+12-Sep-26,Beverage Plant F,Material,,,,68740
+2026-07-19,Garments Unit C,Material,,,,66200
+2026-10-19,Cold Store J,Labour,7.0,0.5,641.0,7805
+14-Oct-26,Textile Mill H,Labour,9.0,1.4,1690.0,11088
+26/09/2026,Laboratory I,material,,,,52262
+2026-07-22, Pharma Plant A ,Labour,10.0,0.4,859.0,11020
+10/08/2026,Food Factory B,Labour,8.0,0.9,846.0,9336
+05-Jul-26,Pharma Plant A,Labour,10.0,0.5,980.0,11150
+30/09/2026,Laboratory I,Transport,,,,"3,700"
+2026-09-17, Beverage Plant F ,Material,,,,107418
+2026-09-13,Beverage Plant F,Labour,9.0,0.5,458.0,10035
+19/08/2026,Warehouse D,Labour,9.0,0.8,1450.0,10386
+09/08/2026,Warehouse D,Labour,10.0,1.1,2325.0,11930
+08/09/2026,Car Park G,Labour,10.0,1.6,1842.0,"12,580"
+31-Aug-26,Hospital E,Labour,6.0,2.3,777.0,8094
+02-Sep-26,Hospital E,transport,,,,"3,400"
+03-Aug-26,Food Factory B,Labour,7.0,2.1,431.0,"9,261"
+10/08/2026,Garments Unit C,Labour,8.0,0.7,1116.0,9128
+20/07/2026,Garments Unit C,Labour,9.0,0.6,1195.0,10152
+13/10/2026,Cold Store J,Material,,,,79813
+07-Oct-26,Textile Mill H,Labour,9.0,0.7,805.0,10269
+2026-09-20, Beverage Plant F ,Labour,8.0,0.9,1353.0,"9,336"
+2026-09-20,Laboratory I,Material,,,,39066
+2026-09-05, Textile Mill H ,Transport,,,,3700
+27/09/2026, Laboratory I ,Transport,,,,3000
+21-Jul-26,Food Factory B,Material,,,,"107,072"
+04-Jul-26,Pharma Plant A,Material,,,,73503
+2026-07-19,Food Factory B,Material,,,,74228
+2026-09-20, Beverage Plant F ,Labour,8.0,0.9,1353.0,"9,336"
+14/10/2026,Textile Mill H,Transport,,,,2200
+06-Oct-26,LABORATORY I,Material,,,,2983
+13/08/2026,Food Factory B,Material,,,,84517
+20-Jul-26,Garments Unit C,Material,,,,54741
+10-Oct-26,Textile Mill H,Material,,,,36095
+10/08/2026,Hospital E,Labour,6.0,2.4,470.0,"8,172"
+2026-08-01,Warehouse D,Transport,,,,1600
+24-Oct-26,Textile Mill H,Labour,9.0,2.1,1431.0,11907
+04/07/2026,Pharma Plant A,Labour,10.0,0.9,832.0,11670
+10/09/2026,Car Park G,Material,,,,56837
+29/08/2026,CAR PARK G,Labour,9.0,1.9,1261.0,11673
+14/09/2026,Beverage Plant F,Material,,,,112824
+13-Sep-26,Laboratory I,Labour,6.0,0.4,472.0,6612
+15/08/2026,Hospital E,Material,,,,92239
+2026-08-25,Hospital E,Transport,,,,4400
+2026-09-08,Car Park G,Material,,,,100533
+13-Jul-26,PHARMA PLANT A,Material,,,,112346
+07-Oct-26,Cold Store J,Labour,7.0,1.5,828.0,8715
+18-Aug-26,Food Factory B,Material,,,,71857
+2026-09-01,Warehouse D,Transport,,,,1400
+13-Aug-26,Hospital E,Labour,6.0,1.1,664.0,7158
+31/08/2026,Car Park G,Labour,6.0,2.3,648.0,8094
+2026-08-16,Food Factory B,Transport,,,,4400
+24-Sep-26,Beverage Plant F,Labour,10.0,1.3,1367.0,"12,190"
+18/10/2026,Cold Store J,Transport,,,,"1,900"
+2026-09-17,BEVERAGE PLANT F,Labour,9.0,0.9,1061.0,"10,503"
+08-Aug-26,Food Factory B,Transport,,,,800
+08/09/2026,Textile Mill H,Material,,,,"52,615"
+30-Aug-26,Hospital E,Material,,,,44075
+05-Sep-26,Textile Mill H,Labour,8.0,2.2,1255.0,10688
+2026-09-10,TEXTILE MILL H,Material,,,,
+17/09/2026,Car Park G,Material,,,,96897
+21/09/2026, Textile Mill H ,Material,,,,63559
+23/08/2026,Warehouse D,Material,,,,"70,021"
+27-Aug-26,Garments Unit C,Labour,9.0,1.0,1490.0,10620
+20/10/2026,Cold Store J,Material,,,,8888
+01-Oct-26,Textile Mill H,Material,,,,54286
+31/08/2026,Beverage Plant F,Material,,,,"121,971"
+02-Sep-26,Warehouse D,Material,,,,34255
+27-Aug-26,Car Park G,Material,,,,84525
+16/09/2026,Beverage Plant F,Labour,9.0,0.1,1066.0,9567
+2026-08-22,Hospital E,Material,,,,"69,862"
+03-Sep-26,Hospital E,Material,,,,89513
+2026-09-29,Car Park G,Material,,,,"82,970"
+30/09/2026,Textile Mill H,Material,,,,56108
+03/09/2026,BEVERAGE PLANT F,labour,8.0,0.7,1094.0,9128
+03/09/2026,Hospital E,Labour,7.0,0.7,748.0,7987
+22/07/2026,Food Factory B,Material,,,,"108,713"
+2026-09-26,Textile Mill H,Material,,,,53073
+12/10/2026,Textile Mill H,Material,,,,63253
+2026-10-28,Textile Mill H,Material,,,,"12,788"
+2026-09-30,Textile Mill H,Labour,8.0,2.2,1197.0,10688
+2026-09-29,Cold Store J,Material,,,,"97,209"
+2026-08-26,Garments Unit C,Labour,8.0,1.0,971.0,9440
+2026-09-22,TEXTILE MILL H,material,,,,"69,524"
+2026-08-23,Garments Unit C,Material,,,,70711
+03-Oct-26,Textile Mill H,Material,,,,60482
